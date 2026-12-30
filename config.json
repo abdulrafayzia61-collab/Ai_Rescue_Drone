@@ -1,0 +1,18 @@
+{
+  "altitude": 4.0,
+  "speed": 1.8,
+  "acceleration": 2.4,
+  "climb_rate": 1.0,
+  "vertical_acceleration": 1.4,
+  "dt": 0.1,
+  "grid": 0.35,
+  "lidar_range": 5.0,
+  "lidar_rays": 96,
+  "sensor_period": 0.4,
+  "camera_size": 112,
+  "camera_fov": 72.0,
+  "hazard_range": 4.0,
+  "hazard_margin": 0.6,
+  "timeout": 420.0,
+  "confirm_frames": 2
+}
